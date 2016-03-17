@@ -1,0 +1,1 @@
+Click [here](http://talecraft.wikia.com/wiki/Talecraft_Wiki) for the official TaleCraft wiki!
