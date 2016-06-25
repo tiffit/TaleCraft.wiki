@@ -25,13 +25,13 @@ EntityObjectWrapper getEntityByName(String name);
 
 BlockStateObjectWrapper getBlockState(int x, int y, int z);
 
-BlockStateObjectWrapper getBlockState(MutableBlockPos pos);
+BlockStateObjectWrapper getBlockState([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos);
 
 BlockStateObjectWrapper getBlockState(BlockPos pos);
 
 BlockObjectWrapper getBlock(int x, int y, int z);
 
-BlockObjectWrapper getBlock(MutableBlockPos pos);
+BlockObjectWrapper getBlock([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos);
 
 BlockObjectWrapper getBlock(BlockPos pos);
 
@@ -39,11 +39,11 @@ void setBlock(BlockPos pos, String type);
 
 void setBlock(BlockPos pos, IBlockState blockState);
 
-void setBlock(MutableBlockPos pos, IBlockState blockState);
+void setBlock([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos, IBlockState blockState);
 
-void setBlock(MutableBlockPos pos, BlockObjectWrapper blockObjectWrapper);
+void setBlock([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos, BlockObjectWrapper blockObjectWrapper);
 
-void setBlock(MutableBlockPos pos, BlockStateObjectWrapper blockStateObjectWrapper);
+void setBlock([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos, BlockStateObjectWrapper blockStateObjectWrapper);
 
 void setBlock(int x, int y, int z, String type);
 
@@ -55,7 +55,7 @@ void setBlock(int x, int y, int z, BlockStateObjectWrapper blockStateObjectWrapp
 
 float getBrightness(int x, int y, int z);
 
-float getBrightness(MutableBlockPos pos);
+float getBrightness([MutableBlockPos](https://github.com/tiffit/TaleCraft/wiki/MutableBlockPos) pos);
 
 float getBrightness(BlockPos pos);
 
