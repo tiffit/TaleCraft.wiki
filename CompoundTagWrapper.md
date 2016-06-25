@@ -5,7 +5,7 @@ NBTTagCompound internal();
 
 List\<String\> getOwnPropertyNames();
 
-CompoundTagWrapper clone();
+[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) clone();
 
 boolean hasKey(String key);
 
