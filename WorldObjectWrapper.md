@@ -7,9 +7,9 @@ List\<String\> getOwnPropertyNames();
 
 EntityObjectWrapper newEntity(String identifier);
 
-EntityObjectWrapper newEntity(CompoundTagWrapper nbt);
+EntityObjectWrapper newEntity([CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
-EntityObjectWrapper newEntity(String identifier, CompoundTagWrapper nbt);
+EntityObjectWrapper newEntity(String identifier,[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
 Object eval(String script);
 
@@ -73,6 +73,6 @@ GameRulesObjectWrapper getGameRules();
 
 WorldBorderObjectWrapper getWorldBorder();
 
-CompoundTagWrapper getData();
+[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) getData();
 ___
 The WorldObjectWrapper class can be found [here](https://github.com/tiffit/TaleCraft/blob/master/src/main/java/de/longor/talecraft/script/wrappers/world/WorldObjectWrapper.java).
