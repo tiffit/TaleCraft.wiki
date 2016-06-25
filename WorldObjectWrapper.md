@@ -9,7 +9,7 @@ List\<String\> getOwnPropertyNames();
 
 [EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity([CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
-[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity(String identifier,[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity(String identifier, [CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
 Object eval(String script);
 
