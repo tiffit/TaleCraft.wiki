@@ -23,7 +23,7 @@ void setDouble(String name, double value);
 
 void setCompound(String name, [CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) wrap);
 
-Set<String> getKeySet();
+Set\<String\> getKeySet();
 
 byte getByte(String name);
 
