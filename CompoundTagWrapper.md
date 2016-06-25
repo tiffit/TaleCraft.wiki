@@ -1,4 +1,4 @@
-**The CompoundTagWrapper does not contain any accessible fields.**
+**The CompoundTagWrapper class does not contain any accessible fields.**
 ___
 ## **The following methods are available:**
 NBTTagCompound internal();
@@ -21,7 +21,7 @@ void setFloat(String name, float value);
 
 void setDouble(String name, double value);
 
-void setCompound(String name, CompoundTagWrapper wrap);
+void setCompound(String name, [CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) wrap);
 
 Set<String> getKeySet();
 
@@ -39,8 +39,8 @@ double getDouble(String name);
 
 String getString(String name);
 
-CompoundTagWrapper copy();
+[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) copy();
 
-CompoundTagWrapper getCompound(String name);
+[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) getCompound(String name);
 ___
 The CompoundTagWrapper class can be found [here](https://github.com/tiffit/TaleCraft/blob/master/src/main/java/de/longor/talecraft/script/wrappers/nbt/CompoundTagWrapper.java).
