@@ -15,11 +15,11 @@ Object eval(String script);
 
 int command(String command);
 
-List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) \> getEntities(String selector);
+List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper)\> getEntities(String selector);
 
 [EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) getEntity(String selector);
 
-List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) \> getEntitiesByName(String name);
+List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper)\> getEntitiesByName(String name);
 
 [EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) getEntityByName(String name);
 
