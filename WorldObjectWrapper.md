@@ -5,23 +5,23 @@ World internal();
 
 List\<String\> getOwnPropertyNames();
 
-EntityObjectWrapper newEntity(String identifier);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity(String identifier);
 
-EntityObjectWrapper newEntity([CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity([CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
-EntityObjectWrapper newEntity(String identifier,[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) newEntity(String identifier,[CompoundTagWrapper](https://github.com/tiffit/TaleCraft/wiki/CompoundTagWrapper) nbt);
 
 Object eval(String script);
 
 int command(String command);
 
-List\<EntityObjectWrapper\> getEntities(String selector);
+List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) \> getEntities(String selector);
 
-EntityObjectWrapper getEntity(String selector);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) getEntity(String selector);
 
-List\<EntityObjectWrapper\> getEntitiesByName(String name);
+List\<[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) \> getEntitiesByName(String name);
 
-EntityObjectWrapper getEntityByName(String name);
+[EntityObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/EntityObjectWrapper) getEntityByName(String name);
 
 BlockStateObjectWrapper getBlockState(int x, int y, int z);
 
