@@ -1,0 +1,1 @@
+Talecraft Scripting Wiki
