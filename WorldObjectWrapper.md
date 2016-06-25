@@ -1,7 +1,7 @@
 **The WorldObjectWrapper does not contain any accessible fields.**
 
 ## **The following methods are available:**
-World internal();
+`World internal();
 List<String> getOwnPropertyNames();
 EntityObjectWrapper newEntity(String identifier);
 EntityObjectWrapper newEntity(CompoundTagWrapper nbt);
@@ -37,7 +37,7 @@ long getTotalTime();
 long getSeed();
 GameRulesObjectWrapper getGameRules();
 WorldBorderObjectWrapper getWorldBorder();
-CompoundTagWrapper getData();
+CompoundTagWrapper getData();`
 
 
 The WorldObjectWrapper class can be found [here](https://github.com/tiffit/TaleCraft/blob/master/src/main/java/de/longor/talecraft/script/wrappers/world/WorldObjectWrapper.java).
