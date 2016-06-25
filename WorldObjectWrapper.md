@@ -3,7 +3,7 @@ ___
 ## **The following methods are available:**
 World internal();
 
-List<String> getOwnPropertyNames();
+List\<String\> getOwnPropertyNames();
 
 EntityObjectWrapper newEntity(String identifier);
 
@@ -15,11 +15,11 @@ Object eval(String script);
 
 int command(String command);
 
-List<EntityObjectWrapper> getEntities(String selector);
+List\<EntityObjectWrapper\> getEntities(String selector);
 
 EntityObjectWrapper getEntity(String selector);
 
-List<EntityObjectWrapper> getEntitiesByName(String name);
+List\<EntityObjectWrapper\> getEntitiesByName(String name);
 
 EntityObjectWrapper getEntityByName(String name);
 
