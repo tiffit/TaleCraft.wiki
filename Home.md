@@ -8,4 +8,4 @@ If the script is ran from an NPC every tick then you will be able to use the NPC
 
 If the script is ran from an NPC upon interaction you will be able to use everything from above as well as being able to use the player than interacted (PlayerObjectWrapper), and the itemstack that was used to interact (ItemStackObjectWrapper).
 
-If the script was ran from none of the above, then you will only be able to use the world in which the script was executed in ([WorldObjectWrapper](https://github.com/tiffit/TaleCraft/wiki/WorldObjectWrapper)).
+No matter what, you will always have access to system (GlobalScriptObject) and out (ConsoleOutput).
